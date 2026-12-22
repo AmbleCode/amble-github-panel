@@ -5,14 +5,17 @@
   "description": "The GitHub panel and Git tools for the Amble workspace Explorer.",
   "license": "Apache-2.0",
   "files": [
-    "paseo-plugin.json",
+    "amble-plugin.json",
     "index.client.ts",
     "assets",
     "README.md",
     "LICENSE"
   ],
   "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
   "peerDependencies": {
-    "@getpaseo/plugin": ">=0.11.2 <0.12.0"
+    "@amble/plugin": ">=0.11.2 <0.12.0"
   }
 }
